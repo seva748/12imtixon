@@ -1,0 +1,31 @@
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 18px 0;
+}
+.header-site{
+  border-bottom: 1.5px solid #E5E7EA
+}
+.nav-popap-wrapper:hover > .nav-popap-inner{
+  height: 200px;
+  opacity: 1;
+}
+
+.nav-popap-wrapper:hover > .nav-popap-nested{
+  height: 140px;
+  opacity: 1;
+}
+
+.span-spn{
+  background: linear-gradient(90deg, #a73227 19.83%, #FBBC05 65%, #34A853 82.29%, #4285F4 100%);
+}
+
+.button-btn{
+  background: linear-gradient(90deg, #EA4335 19.83%, #FBBC05 65%, #34A853 82.29%, #4285F4 100%);
+}
